@@ -2,7 +2,7 @@
 """One-Line Recipe for the Perfect Pancakes — make.fun entry.
 
 Pure Python standard library, no network. Writes one sentence
-(<= 200 chars) deterministically to /output/entry.txt.
+(<= 200 chars, verified locally) deterministically to /output/entry.txt.
 """
 import os
 from pathlib import Path
